@@ -1,5 +1,12 @@
 # @livekit/agents-plugin-fishaudio
 
+## 1.12.2
+
+### Patch Changes
+
+- Stop Fish Audio TTS from ending the process when a stream is closed while its audio is still arriving, for example when the user interrupts the agent. - [#3308](https://github.com/livekit/agents-js/pull/3308) ([@lumpinif](https://github.com/lumpinif))
+- Updated dependencies: @livekit/agents@1.12.2, @livekit/agents-plugin-openai@1.12.2
+
 ## 1.12.1
 
 ### Patch Changes
